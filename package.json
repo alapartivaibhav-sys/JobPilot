@@ -1,0 +1,8 @@
+{
+  "name": "jobpilot",
+  "private": true,
+  "scripts": {
+    "postinstall": "node -e \"const fs = require('node:fs'); fs.mkdirSync('vendor', { recursive: true }); for (const [source, dest] of [['legacy/build/pdf.min.mjs', 'pdf.mjs'], ['legacy/build/pdf.worker.min.mjs', 'pdf.worker.mjs'], ['LICENSE', 'LICENSE']]) fs.copyFileSync('node_modules/pdfjs-dist/' + source, 'vendor/' + dest);\""
+  },
+  "dependencies": { "pdfjs-dist": "5.6.205" }
+}
